@@ -39,6 +39,42 @@ to designing forensic challenges for a six-stage CTF.
 
 ## 🚀 Featured Projects
 
+### 🔐 Vaultline — Secure File-Sharing Portal
+
+I built Vaultline to give file owners control over who can download a document and for how long. The backend checks access on every download, so an expired or revoked share also blocks requests made with a previously copied link.
+
+**Features**
+
+- Share PDFs and PNGs with a registered recipient and set an expiry time.
+- Review a file’s activity history to see who received access, whose download was authorized, and when access was revoked.
+- Verify download permissions with six automated tests covering owners, active recipients, unrelated users, expired shares, revoked shares, and signed-out visitors.
+
+**Tech Stack**
+
+`Java` `Spring Boot` `Spring Security` `React` `TypeScript` `PostgreSQL` `Flyway` `Docker Compose` `JUnit`
+
+🔗 [View Vaultline on GitHub](https://github.com/Sajeebarath/vaultline)
+
+---
+
+### 🛡️ Mini SOC Login Monitor
+
+I built a security monitoring dashboard that turns login events into alerts. An analyst can open an alert, trace it back to the events that triggered it, and record an investigation decision.
+
+**Features**
+
+- Import login events from CSV and explore them in the dashboard.
+- Review each alert’s event timeline and save investigation notes and decisions separately for each case.
+- Compare detection thresholds on the same dataset to see how changing a rule affects which login patterns trigger alerts.
+
+**Tech Stack**
+
+`Python` `React` `JavaScript`
+
+🔗 [View Mini SOC Login Monitor on GitHub](https://github.com/Sajeebarath/mini-soc-login-monitor)
+
+---
+
 ### 🔐 OWASP NodeGoat — Application Security & DevSecOps
 
 Our team used OWASP NodeGoat to investigate vulnerabilities in a training web application.
